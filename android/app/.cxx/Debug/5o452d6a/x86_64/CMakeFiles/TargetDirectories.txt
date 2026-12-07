@@ -1,0 +1,2 @@
+C:/Users/ahmad/StudioProjects/gp_pro-main (1)/gp_pro-main/android/app/.cxx/Debug/5o452d6a/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/ahmad/StudioProjects/gp_pro-main (1)/gp_pro-main/android/app/.cxx/Debug/5o452d6a/x86_64/CMakeFiles/rebuild_cache.dir
